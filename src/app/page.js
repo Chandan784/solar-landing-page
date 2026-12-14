@@ -719,7 +719,7 @@ Message: ${data.get("message")}`;
         {/* SOCIAL MEDIA */}
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 pt-8 md:flex-row">
           <p className="text-xs text-slate-500">
-            © {new Date().getFullYear()} BIPASA Solar and Agri Solutions.
+            © {2027} BIPASA Solar and Agri Solutions.
             All rights reserved.
           </p>
 
